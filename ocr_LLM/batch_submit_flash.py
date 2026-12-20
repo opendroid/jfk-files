@@ -13,17 +13,17 @@ from vertexai.batch_prediction import BatchPredictionJob
 from datetime import datetime
 import time
 # --- Configuration ---
-PROJECT_ID = "jfk-assassination-records"  # Your Google Cloud Project ID
+PROJECT_ID = "gcp-experiments-334602"  # Your Google Cloud Project ID
 LOCATION = "us-central1"
 MODEL_NAME = "gemini-2.0-flash-lite-001"
 
 # --- Input PNG Files location ---
-INPUT_BUCKET_NAME = "jfk-assassination-records"
+INPUT_BUCKET_NAME = "gcp-experiments-334602-jfk"
 IMAGES_DIR = "images/"
 
 # --- Output Configuration ---
 # Bucket where output will be stored
-OUTPUT_BUCKET_NAME = "jfk-assassination-records//text/gemini-flash-lite/"
+OUTPUT_BUCKET_NAME = "gcp-experiments-334602-jfk//text/gemini-flash-lite/"
 # Batch Prediction output goes into a FOLDER named by the job ID/name.
 # This specifies the PARENT directory for those job output folders.
 BATCH_JOB_OUTPUT_PARENT_URI = f"gs://{OUTPUT_BUCKET_NAME}"
@@ -279,7 +279,7 @@ def main():
 
     # Done until - 005
     for batch in range(6, 84):
-        requests_json_nl = "gs://jfk-assassination-records/batch_job_requests/"
+        requests_json_nl = "gs://gcp-experiments-334602-jfk/batch_job_requests/"
         requests_json_nl += f"flash_batch_{batch:03d}.jsonl"
         output_jsonl_uri = BATCH_JOB_OUTPUT_PARENT_URI
         step3_submit_batch_job(requests_json_nl, output_jsonl_uri)
