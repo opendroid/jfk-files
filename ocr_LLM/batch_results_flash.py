@@ -143,7 +143,7 @@ def print_summary(summary):
 
 def fetch_prediction_files(storage_client, bucket_name, blob_name):
     """The files are stred in as:
-    gs://jfk-assassination-records/text/gemini-flash-lite/**/predictions.jsonl
+    gs://gcp-experiments-334602-jfk/text/gemini-flash-lite/**/predictions.jsonl
     The function will return a list of the prediction files.
 
     Args:
@@ -190,7 +190,7 @@ def main():
 
     # Get a list of all the prediction files names, Get all
     # the **/predictions.jsonl files
-    bucket_name = "jfk-assassination-records"
+    bucket_name = "gcp-experiments-334602-jfk"
     blob_name = "text/gemini-flash-lite/"
     prediction_file_names = fetch_prediction_files(storage_client,
                                                    bucket_name, blob_name)

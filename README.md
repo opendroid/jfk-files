@@ -80,7 +80,7 @@ The `data_prep` contains utilities to extract the filenames from webspage and do
 
 The downloaded data is saved on the:
 - [huggingface](https://huggingface.co/datasets/opendriod/jfk-assassination-records)
-- [Google Storage Bucket](https://storage.googleapis.com/jfk-assassination-records)
+- [Google Storage Bucket](https://storage.googleapis.com/gcp-experiments-334602-jfk)
 
 The data folder structure is as follows:
 
